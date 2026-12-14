@@ -1,4 +1,4 @@
-<img src="C:/Users/lenovo/Desktop/ljlvscode/jarringslee-profile/header.svg" width="100%" alt="jarringslee · Web apps and AI tools · E4 plus BD A0 decodes to 你" />
+<img src="C:/Users/lenovo/Desktop/ljlvscode/jarringslee/header.svg" width="100%" alt="jarringslee · Web apps and AI tools · E4 plus BD A0 decodes to 你" />
 
 ### Now building
 
