@@ -6,7 +6,7 @@
 
 ### ✅About me
 
-```json
+```bash
 jarringslee@portfolio:~$ whoami
 > jarringslee — Frontend Developer
 
