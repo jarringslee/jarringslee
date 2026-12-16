@@ -7,12 +7,16 @@
 ### ✅About me
 
 ```json
+jarringslee@portfolio:~$ whoami
+> jarringslee — Frontend Developer
+
+jarringslee@portfolio:~$ cat currently.json
 {
   "handle": "jarringslee",
   "role": "Software Engineer",
   "major": "New Energy Materials and Devices",
   "focus": ["Web development", "AI tools", "LLM & Agent"],
-  "hates": ["math", "physics",]
+  "hates": ["math", "physics"]
 }
 ```
 
